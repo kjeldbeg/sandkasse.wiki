@@ -1,2 +1,2 @@
-* [Home]()
+* [Home]("")
 * [Syntese](Syntese)
