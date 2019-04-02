@@ -1,3 +1,2 @@
-Links
-
-[Home](#Home)
+[Home]()
+[Syntese](Syntese)
