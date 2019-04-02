@@ -1,3 +1,3 @@
 Welcome to the sandkasse wiki!
 
-[Syntese guide](/Syntese)
+[Syntese guide](Syntese)
